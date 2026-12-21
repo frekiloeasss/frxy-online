@@ -32,3 +32,6 @@ network*.json
 *config.json
 *connection.json
 *token*
+*.sql
+!database/accounts.sql
+!database/network-diagnostics.sql

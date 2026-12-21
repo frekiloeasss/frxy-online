@@ -31,6 +31,18 @@ Get-FileHash .\FRXY-4.3.100-online-r40.apk -Algorithm SHA256
 | `build/` | 客户端源码一致性校验、R40 增量构建及打包脚本。 |
 | `development/` | 单独保存的更新弹窗改版及其测试。此版只提示目标版本，尚未包含在签名 R40 中。 |
 
+## 初始化 SQLite 数据库
+
+[账号与角色库](database/accounts.sql) 包含 13 张表，保留 R40 的全英雄和皮肤解锁开关。[联机诊断库](database/network-diagnostics.sql) 包含事件表及时间、对局索引。两个 SQL 文件均不包含玩家数据。
+
+首次部署时，在启动服务前从仓库根目录运行以下命令。
+
+```powershell
+python database/init_db.py
+```
+
+脚本使用 Python 自带的 SQLite，在 `local_server/data/` 下创建 `accounts.sqlite3` 和 `network-diagnostics.sqlite3`。任一数据库已存在时，脚本会停止，保留原文件。已有部署无需执行此步骤。新建库没有预设账号，请通过客户端注册。
+
 ## 运行测试
 
 在仓库根目录使用 Python 3.14 和 PowerShell 运行。测试使用临时数据库，不需要连接线上服务器。

@@ -1,0 +1,770 @@
+{
+  "8": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "10": {
+    "road": 1,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "12": {
+    "road": 3,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "13": {
+    "road": 1,
+    "skill": 901,
+    "bot": true,
+    "tree": 206349
+  },
+  "14": {
+    "road": 4,
+    "skill": 906,
+    "bot": true,
+    "tree": 206349
+  },
+  "15": {
+    "road": 2,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "16": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "17": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "18": {
+    "road": 2,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "19": {
+    "road": 3,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "20": {
+    "road": 1,
+    "skill": 901,
+    "bot": true,
+    "tree": 206349
+  },
+  "21": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "22": {
+    "road": 1,
+    "skill": 908,
+    "bot": true,
+    "tree": 206349
+  },
+  "23": {
+    "road": 3,
+    "skill": 901,
+    "bot": true,
+    "tree": 206349
+  },
+  "24": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "25": {
+    "road": 4,
+    "skill": 906,
+    "bot": true,
+    "tree": 206349
+  },
+  "26": {
+    "road": 1,
+    "skill": 901,
+    "bot": true,
+    "tree": 206349
+  },
+  "27": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "28": {
+    "road": 1,
+    "skill": 901,
+    "bot": false,
+    "tree": 206349
+  },
+  "29": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "30": {
+    "road": 1,
+    "skill": 908,
+    "bot": true,
+    "tree": 206349
+  },
+  "31": {
+    "road": 2,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "32": {
+    "road": 1,
+    "skill": 908,
+    "bot": true,
+    "tree": 206349
+  },
+  "33": {
+    "road": 5,
+    "skill": 901,
+    "bot": true,
+    "tree": 206349
+  },
+  "34": {
+    "road": 3,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "35": {
+    "road": 5,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "36": {
+    "road": 5,
+    "skill": 908,
+    "bot": true,
+    "tree": 206349
+  },
+  "37": {
+    "road": 4,
+    "skill": 906,
+    "bot": true,
+    "tree": 206349
+  },
+  "38": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "39": {
+    "road": 2,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "40": {
+    "road": 3,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "41": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "42": {
+    "road": 4,
+    "skill": 906,
+    "bot": true,
+    "tree": 206349
+  },
+  "43": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "44": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "45": {
+    "road": 5,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "46": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "47": {
+    "road": 3,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "48": {
+    "road": 1,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "49": {
+    "road": 4,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "50": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "51": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "52": {
+    "road": 2,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "53": {
+    "road": 1,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "54": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "55": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "56": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "57": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "58": {
+    "road": 5,
+    "skill": 901,
+    "bot": true,
+    "tree": 206349
+  },
+  "59": {
+    "road": 5,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "60": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "61": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "62": {
+    "road": 5,
+    "skill": 901,
+    "bot": false,
+    "tree": 206349
+  },
+  "63": {
+    "road": 3,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "64": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "65": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "66": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "67": {
+    "road": 2,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "68": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "69": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "70": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "71": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "72": {
+    "road": 1,
+    "skill": 901,
+    "bot": false,
+    "tree": 206349
+  },
+  "73": {
+    "road": 2,
+    "skill": 901,
+    "bot": true,
+    "tree": 206349
+  },
+  "74": {
+    "road": 1,
+    "skill": 901,
+    "bot": false,
+    "tree": 206349
+  },
+  "75": {
+    "road": 1,
+    "skill": 901,
+    "bot": false,
+    "tree": 206349
+  },
+  "76": {
+    "road": 1,
+    "skill": 901,
+    "bot": false,
+    "tree": 206349
+  },
+  "77": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "78": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "79": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "80": {
+    "road": 1,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "81": {
+    "road": 2,
+    "skill": 904,
+    "bot": true,
+    "tree": 206349
+  },
+  "82": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "83": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "84": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "85": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "86": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "87": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "92": {
+    "road": 3,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "93": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "94": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "95": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "96": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "97": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "98": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "99": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "100": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "101": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "102": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "103": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "104": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "105": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "106": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "107": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "108": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "109": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "110": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "112": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "113": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "114": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "115": {
+    "road": 5,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "116": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "117": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "119": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "122": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "124": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "125": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "129": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "130": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "131": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "132": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "133": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "135": {
+    "road": 1,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "136": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "139": {
+    "road": 1,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "140": {
+    "road": 1,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "141": {
+    "road": 1,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "142": {
+    "road": 1,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "143": {
+    "road": 1,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "144": {
+    "road": 2,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "145": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "146": {
+    "road": 1,
+    "skill": 908,
+    "bot": false,
+    "tree": 206349
+  },
+  "147": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "148": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "149": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "150": {
+    "road": 1,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  },
+  "151": {
+    "road": 4,
+    "skill": 906,
+    "bot": false,
+    "tree": 206349
+  },
+  "152": {
+    "road": 3,
+    "skill": 904,
+    "bot": false,
+    "tree": 206349
+  }
+}

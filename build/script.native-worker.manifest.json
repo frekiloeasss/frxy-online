@@ -1,0 +1,19 @@
+{
+  "sha256": "6ad51a37d63637b4979af106bff6052f1375c4efb623e5119f0a29e8a19884c7",
+  "bytes": 61406900,
+  "observer": false,
+  "performance_probe_added": false,
+  "checks": {
+    "roundtrip": true,
+    "original_payload_preserved": true,
+    "other_entries_preserved": true
+  },
+  "revision": "20261102-r38-server-authority",
+  "version_code": 38,
+  "p2p_enabled": false,
+  "endpoint": "127.0.0.1",
+  "player_client": false,
+  "public_updater_enabled": false,
+  "movement_stop_fix": true,
+  "monster_max_hp": true
+}

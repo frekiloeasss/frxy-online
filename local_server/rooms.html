@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双人房间测试</title>
+<style>body{font:16px system-ui;background:#eef2f8;color:#182333;margin:0}main{max-width:720px;margin:32px auto;padding:24px;background:white;border-radius:16px}button,input,select{font:inherit;padding:10px;margin:6px;border:1px solid #b6c3d4;border-radius:8px}button{cursor:pointer}button:disabled{opacity:.5}#status{white-space:pre-wrap}li{padding:8px}.note{padding:12px;background:#fff4d4;border-radius:8px}</style>
+<main><a href="/">返回账号页</a><h1>双人房间测试</h1>
+<p class="note">目前可以测试组房、选人和准备。游戏战斗尚未接通，准备完成后不会进入联机对局。</p>
+<p id="identity"></p><section id="entry" hidden>
+<select id="teams"><option value="opponents">互为对手</option><option value="together">同一队伍</option></select><button id="create">创建房间</button><br>
+<input id="code" aria-label="六位房间码" placeholder="六位房间码" maxlength="6" inputmode="numeric"><button id="join">加入房间</button></section>
+<section id="room" hidden><h2 id="title"></h2><p id="phase"></p><ul id="players"></ul>
+<label>你的英雄<select id="hero"></select></label><button id="select">确认选人</button><button id="ready">准备</button><button id="leave">离开房间</button></section><p id="status" role="status"></p></main>
+<script>
+const $=id=>document.getElementById(id);let current=null,uid=null,busy=false;
+async function api(action,body){const r=await fetch('/api/rooms/'+action,body===undefined?{}:{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const d=await r.json();if(!r.ok)throw Error(d.error||'请求失败');return d}
+function render(room){current=room;$('entry').hidden=!!room;$('room').hidden=!room;if(!room)return;$('title').textContent='房间 '+room.code;$('phase').textContent=({waiting:'等待双方选人、准备',loading:'双方已准备，等待游戏接入',awaiting_adapter:'加载屏障已就绪，战斗尚未接通'})[room.phase]||room.phase;$('players').replaceChildren();for(const p of Object.values(room.players)){const li=document.createElement('li');li.textContent=p.nickname+' · 队伍'+p.camp+' · 英雄'+p.hero_id+' · '+(p.ready?'已准备':'未准备');$('players').append(li)}const me=room.players[uid];$('ready').textContent=me.ready?'取消准备':'准备';$('select').disabled=$('ready').disabled=room.phase!=='waiting';}
+async function act(fn){if(busy)return;busy=true;try{await fn();$('status').textContent=''}catch(e){$('status').textContent=e.message}finally{busy=false}}
+$('create').onclick=()=>act(async()=>render(await api('create',{teams:$('teams').value})));
+$('join').onclick=()=>act(async()=>render(await api('join',{code:$('code').value.trim()})));
+$('select').onclick=()=>act(async()=>render(await api('select',{hero_id:Number($('hero').value)})));
+$('ready').onclick=()=>act(async()=>render(await api('ready',{ready:!current.players[uid].ready,revision:current.revision})));
+$('leave').onclick=()=>act(async()=>{await api('leave',{});render(null)});
+async function init(){try{const r=await fetch('/api/game/profile');if(!r.ok)throw Error('请先在账号页登录，每位玩家使用不同账号。');const d=await r.json();uid=d.role.user_id;$('identity').textContent=d.role.nickname+' · 角色'+d.role.num_id;for(const h of d.catalog.filter(h=>d.role.heroes.includes(h.id))){const o=document.createElement('option');o.value=h.id;o.textContent=h.name;o.selected=h.id===d.role.display_hero;$('hero').append(o)}try{render(await api('state'))}catch{render(null)}}catch(e){$('status').textContent=e.message}}
+setInterval(async()=>{if(!current||busy||document.hidden)return;try{render(await api('state'))}catch(e){$('status').textContent=e.message;render(null)}},2000);init();
+</script></html>

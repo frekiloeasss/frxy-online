@@ -1,0 +1,17 @@
+{
+  "sha256": "d55d72f9055552f6efe451aa7c6e5e232651dd1ca518b7fb22e984f705692c5d",
+  "bytes": 61412126,
+  "observer": false,
+  "performance_probe_added": false,
+  "checks": {
+    "roundtrip": true,
+    "original_payload_preserved": true,
+    "other_entries_preserved": true
+  },
+  "revision": "20261103-r40-battle-sync",
+  "version_code": 40,
+  "p2p_enabled": false,
+  "authority": "server-authority-v1",
+  "player_host_authority": false,
+  "network_diagnostics": true
+}

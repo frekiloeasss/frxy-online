@@ -20,7 +20,7 @@ Get-FileHash .\FRXY-4.3.100-online-r40.apk -Algorithm SHA256
 
 ## 源码范围
 
-这是基于已有 Android 客户端开发的联机功能源码。原厂游戏引擎、原始服务端源码、签名私钥、私有运行包和玩家数据均未收录。仓库可单独运行下面的测试，完整对局仍需配套资源和模拟器环境。
+这是基于已有 Android 客户端开发的联机功能源码。NeoX 引擎二进制和托管运行包已单独放在 R40 发布页。仓库未收录原厂引擎源码、原始服务端源码、签名私钥和玩家数据。仓库可单独运行下面的测试，完整对局仍需配套资源和模拟器环境。
 
 | 目录 | 内容 |
 | --- | --- |
@@ -30,6 +30,29 @@ Get-FileHash .\FRXY-4.3.100-online-r40.apk -Algorithm SHA256
 | `tools/` | 旧版直连协议的回归测试依赖。R40 的玩家端以 `client/` 为准。 |
 | `build/` | 客户端源码一致性校验、R40 增量构建及打包脚本。 |
 | `development/` | 单独保存的更新弹窗改版及其测试。此版只提示目标版本，尚未包含在签名 R40 中。 |
+
+## NeoX 引擎与模拟器托管包
+
+| 下载 | 用途 |
+| --- | --- |
+| [NeoX Android 引擎二进制](https://github.com/frekiloeasss/frxy-online/releases/download/r40/FRXY-4.3.100-NeoX-Android.zip) | ARM64 和 ARMv7 的 `libclient.so`、`libc++_shared.so` 与原版 `assets/neox.xml`。这些库已内置于 APK，单独下载仅供查阅。 |
+| [R40 托管运行包](https://github.com/frekiloeasss/frxy-online/releases/download/r40/FRXY-R40-ServerRuntime.zip) | 运行中的 R40 服务所用的 `script.native-worker.npk`、配套清单、托管底包差异数据与还原工具。 |
+| [两个 ZIP 的 SHA-256](https://github.com/frekiloeasss/frxy-online/releases/download/r40/FRXY-R40-runtime-SHA256SUMS.txt) | 下载完成后可用 `Get-FileHash` 对照校验。 |
+
+手机玩家只需安装上方的 R40 APK。专用模拟器需要支持加载外部脚本的 R18 底包。玩家版 R40 已关闭该加载路径，不能直接用来托管。
+
+### 准备专用模拟器
+
+在 Windows 本地 NTFS 磁盘上使用全新的仓库副本，将 R40 APK 和托管 ZIP 放在仓库根目录，预留至少 2 GB 可用空间。用 Python 3.11 或更新版本运行以下命令。已有部署请在独立目录准备，避免覆盖在用文件。
+
+```powershell
+Expand-Archive -LiteralPath .\FRXY-R40-ServerRuntime.zip -DestinationPath .
+python .\restore_worker_apk.py .\FRXY-4.3.100-online-r40.apk
+```
+
+工具离线复用 R40 资源，校验输入、工作包和输出的 SHA-256。输出为 `release/FRXY-4.3.100-online-merged-r18.apk`，只安装到专用托管模拟器。不要将它覆盖安装到玩家手机。脚本不会安装 APK、启动模拟器或修改线上服务。
+
+解压后 `local_server/runtime/` 中的文件供服务端启动器读取。清单保留基线版本号 38，当前工作包的 SHA-256 为 `6ad51a37d63637b4979af106bff6052f1375c4efb623e5119f0a29e8a19884c7`。启动器在每局生成临时凭据。还需按下方运行依赖配置模拟器并准备游戏补充资源。
 
 ## 初始化 SQLite 数据库
 

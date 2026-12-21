@@ -35,3 +35,7 @@ network*.json
 *.sql
 !database/accounts.sql
 !database/network-diagnostics.sql
+/worker-base/
+/restore_worker_apk.py
+/SHA256SUMS.txt
+/FRXY-R40-runtime-SHA256SUMS.txt
